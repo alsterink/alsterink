@@ -8,7 +8,9 @@
               script-src 'self' https://cdn.jsdelivr.net https://www.googleapis.com https://www.googletagmanager.com https://www.google-analytics.com; 
               style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; 
               font-src 'self' https://fonts.gstatic.com;
-              img-src 'self' data:;
+              worker-src 'self' blob:;
+              connect-src 'self' https://formspree.io https://cdn.contentful.com;
+              img-src 'self' data: http://images.ctfassets.net;
               object-src 'none';"
     />
 
@@ -54,8 +56,8 @@
 
     <title>Alster Ink</title>
   
-    <script type="module" crossorigin src="/assets/index-BVZ7zRPI.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DKfZYCHe.css">
+    <script type="module" crossorigin src="/assets/index-Cfx9n-51.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BGeXLKvC.css">
   </head>
   <body>
     <div id="root"></div>
